@@ -1270,6 +1270,8 @@ pdf 635: http://www.math.ubc.ca/~bennett/B-CJM-Pillai.pdf (On some exponential e
 
 pdf 636: https://londmathsoc.onlinelibrary.wiley.com/doi/epdf/10.1112/blms.70103 (On Artin's conjecture on average and short character sums)
 
+pdf 637: https://repunit-koide.jimdofree.com/app/download/10317119350/Repunit100-20250822.pdf?t=1796297596 (Factors of Repunit Numbers)
+
 doc 1: https://www.primepuzzles.net/puzzles/Minimal%20Primes%204k+1,%204k-1,%20pu%20178.doc
 
 doc 2: http://www.primenumbers.net/Documents/genp1eng.doc
